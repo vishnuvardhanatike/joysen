@@ -382,14 +382,23 @@ function Reviews() {
 
 function Locations() {
   const studioPhotos = [
-    { src: "/assets/studio/studio-01.jpg", alt: "Wide view of the tattoo studio interior and workstation" },
-    { src: "/assets/studio/studio-02.jpg", alt: "Vertical view of the studio floor and work area" },
-    { src: "/assets/studio/studio-03.jpg", alt: "Decorative display and plants inside the studio" },
-    { src: "/assets/studio/studio-04.jpg", alt: "Studio seating and tattoo workstation" },
-    { src: "/assets/studio/studio-05.jpg", alt: "Client seating area with framed wall art" },
-    { src: "/assets/studio/studio-06.jpg", alt: "Wide view of the studio lounge and seating" },
-    { src: "/assets/studio/studio-07.jpg", alt: "Vertical view of the studio lounge and ceiling" },
-    { src: "/assets/studio/studio-08.jpg", alt: "Studio-branded printed artwork" }
+    { src: "/assets/studio/studio-01.jpg", alt: "Joysen Kondapur studio photograph 01" },
+    { src: "/assets/studio/studio-02.jpg", alt: "Joysen Kondapur studio photograph 02" },
+    { src: "/assets/studio/studio-03.jpg", alt: "Joysen Kondapur studio photograph 03" },
+    { src: "/assets/studio/studio-04.jpg", alt: "Joysen Kondapur studio photograph 04" },
+    { src: "/assets/studio/studio-05.jpg", alt: "Joysen Kondapur studio photograph 05" },
+    { src: "/assets/studio/studio-06.jpg", alt: "Joysen Kondapur studio photograph 06" },
+    { src: "/assets/studio/studio-07.jpg", alt: "Joysen Kondapur studio photograph 07" },
+    { src: "/assets/studio/studio-08.jpg", alt: "Joysen Kondapur studio photograph 08" },
+    { src: "/assets/studio/studio-09.jpg", alt: "Joysen Kondapur studio photograph 09" },
+    { src: "/assets/studio/studio-10.jpg", alt: "Joysen Kondapur studio photograph 10" },
+    { src: "/assets/studio/studio-11.jpg", alt: "Joysen Kondapur studio photograph 11" },
+    { src: "/assets/studio/studio-12.jpg", alt: "Joysen Kondapur studio photograph 12" },
+    { src: "/assets/studio/studio-13.jpg", alt: "Joysen Kondapur studio photograph 13" },
+    { src: "/assets/studio/studio-14.jpg", alt: "Joysen Kondapur studio photograph 14" },
+    { src: "/assets/studio/studio-15.jpg", alt: "Joysen Kondapur studio photograph 15" },
+    { src: "/assets/studio/studio-16.jpg", alt: "Joysen Kondapur studio photograph 16" },
+    { src: "/assets/studio/studio-17.jpg", alt: "Joysen Kondapur studio photograph 17" }
   ];
   const [activePhoto, setActivePhoto] = useState<number | null>(null);
   const closePhoto = () => setActivePhoto(null);
@@ -417,20 +426,13 @@ function Locations() {
 
   return <section className="location-section section" id="location">
     <div className="location-main">
-      <SectionHeading kicker="INSIDE THE STUDIO" title={<>Visit our<br /><em style={{ color: "#811619" }}>Kondapur studio.</em></>} copy="Explore the studio photos and walkthrough supplied for this project. Call ahead to confirm artist availability and appointment timing." />
+      <SectionHeading kicker="INSIDE THE STUDIO" title={<>Visit our<br /><em style={{ color: "#811619" }}>Kondapur studio.</em></>} copy="Explore photographs of our Kondapur studio. Call ahead to confirm artist availability and appointment timing." />
       <a className="button button-light" href="https://maps.app.goo.gl/aqSFXjRLT8FBNTef9">Get directions <ArrowUpRight size={16} /></a>
       <p className="studio-address-note">Beside Barbeque Nation / beside RRG Wines, Circle, opposite Sarath City Capital Mall (AMB Mall), near Kothaguda, Kondapur, Hyderabad, Telangana 500084.</p>
     </div>
     <div className="studio-media">
       <div className="studio-photo-grid">
         {studioPhotos.slice(0, 6).map((photo, index) => photoButton(photo, index, `studio-photo-${index + 1}`))}
-      </div>
-      <div className="studio-video-wrap">
-        <video controls playsInline preload="metadata" poster="/assets/studio/studio-01.jpg" aria-label="Walkthrough video of the tattoo studio">
-          <source src="/assets/studio/studio-walkthrough.mp4" type="video/mp4" />
-          Your browser does not support the video element.
-        </video>
-        <div className="studio-video-caption"><span>TAKE A CLOSER LOOK</span><span>STUDIO WALKTHROUGH · 00:15</span></div>
       </div>
       <div className="studio-photo-grid studio-photo-grid-secondary">
         {studioPhotos.slice(6).map((photo, index) => photoButton(photo, index + 6))}
@@ -441,7 +443,7 @@ function Locations() {
       <button type="button" className="studio-lightbox-nav studio-lightbox-prev" onClick={(event) => { event.stopPropagation(); movePhoto(-1); }} aria-label="Previous studio photo">‹</button>
       <figure className="studio-lightbox-content" onClick={(event) => event.stopPropagation()}>
         <img src={studioPhotos[activePhoto].src} alt={studioPhotos[activePhoto].alt} />
-        <figcaption>{studioPhotos[activePhoto].alt} <span>{String(activePhoto + 1).padStart(2, "0")} / 08</span></figcaption>
+        <figcaption>{studioPhotos[activePhoto].alt} <span>{String(activePhoto + 1).padStart(2, "0")} / {String(studioPhotos.length).padStart(2, "0")}</span></figcaption>
       </figure>
       <button type="button" className="studio-lightbox-nav studio-lightbox-next" onClick={(event) => { event.stopPropagation(); movePhoto(1); }} aria-label="Next studio photo">›</button>
     </div>}

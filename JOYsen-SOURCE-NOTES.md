@@ -1,20 +1,23 @@
-# Joysen Tattoo Studio content notes (V9)
+# Joysen source details and asset provenance
 
-This project changes the previous Aliens Tattoo demo into a Joysen Tattoo Studio Kondapur information site.
+The following content was transcribed from the user-provided `joysen-tattoo-site-details.zip` (`details.md`, captured 2026-11-03). It is source-derived, not independently verified.
 
-## Information added
-- Studio name: Joysen Tattoo & Piercing Studio.
-- Phone: +91 88977 70464.
-- Address used: Above Sarovar Restaurant, Opp. Spiritz Wines, 1-63/16, near Kothaguda Cross Roads, Kondapur, Hyderabad, Telangana 500084.
-- Hours shown: daily 11:00 AM–9:00 PM (third-party directory listing; call to reconfirm).
-- Services described in listings: custom tattoos, portrait tattoos, 3D tattoos, cover-up tattoos, and piercing.
-- Price display: "Starting from ₹500" is an indicative figure reported by LBB, not a verified current studio price list. Final price varies by design and must be confirmed directly.
+- Phone: 08897770464
+- Email: joysentattookondapur@gmail.com
+- Address: Capital Mall AMB Mall, besides Barbeque Nation / besides RRG Wines, circle, opposite Sharath City, near Kothaguda, Kondapur, Telangana 500084
+- Services: tattooing, piercing, tattoo cover up, tattoo design
+- Price list: ₹500 per inch; Tiny under 2 in, Small under 5 in, Medium under 12 in, Large 12 in and above
+- Site-listed stats: 2300 happy clients, 14 expert team, 60 design categories, 10000 new designs
+- Listed categories: portrait, religious, small, couple, travel, geometric, pet tattoos
+- Site-listed studio features: professional, modern tools, experienced, new designs, unique, laser removal
+- Social profiles and WhatsApp destination are included in the footer/contact area.
 
-## Sources
-- User-provided website: http://joysentattoostudiokondapur.com/index.html (could not be fetched during this build; no website images or detailed price chart could be extracted).
-- LBB listing: https://lbb.in/hyderabad/joysen-tattoos-7a280b/ (reports INR 500 onwards; dated editorial listing).
-- Magicpin listing: https://magicpin.in/Hyderabad/Sarath-City-Capital-Mall/Beauty/Joysen-Tattoo-Studio-Kondapur/store/870b0b (phone, address vicinity, services, reported hours).
-- WorldOrgs directory: https://pk.worldorgs.com/catalog/kondapur/tattoo-shop/joysen-tattoo-studio-kondapur (address and user-review context).
+The supplied logo image is installed at `public/assets/brand/joysen-logo.png`.
 
-## Image limitation
-The supplied website timed out and could not be fetched. This build retains the eight studio interior photos and walkthrough video previously supplied by the user. It does NOT claim those images are tattoo portfolio images. No third-party website photos have been copied or hotlinked. Upload the original site's photos or a ZIP of images to replace these assets accurately.
+The user-provided archive also contained `image_urls.txt` with image paths from the source site. Those URLs are preserved in the source archive, but those image files were not included in the ZIP and have not been downloaded into this project. Existing studio photos remain the eight images previously supplied by the user. No tattoo portfolio or artist portraits are invented.
+
+The pricing tiers reproduce the supplied wording. Because the source uses overlapping thresholds ("under 2", "under 5", "under 12"), confirm the intended boundaries with the studio before treating this as a final quote calculator.
+
+
+## Pricing discrepancy preserved
+The supplied source details state both “Prices start from 2000 INR” and pricing tiers at “Rs.500 per inch”. These are not necessarily equivalent (minimum charge may apply), so the site should not imply that every tattoo starts at ₹500 total. Confirm the minimum charge and tier boundaries with the studio before publishing a calculator.
